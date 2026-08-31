@@ -11,24 +11,6 @@ I specialize in building robust, scalable backend systems and developer tools. W
 - **Frameworks:** ![Leapkit](https://img.shields.io/badge/Leapkit-Go-blue?style=flat-square) ![GoBuffalo](https://img.shields.io/badge/Buffalo-Go-cyan?style=flat-square) ![Rails](https://img.shields.io/badge/Rails-CC0000?style=flat-square&logo=ruby-on-rails&logoColor=white)
 - **Specialties:** TDD (Test Driven Development), API Design, SMTP Protocols, Algorithm Optimization, Financial Engineering.
 
----
-
-### 🌟 Featured Projects
-
-#### [Darkan](https://github.com/BryanMoslo/Darkan)
-An exploratory tool built in Go for searching and navigating relevant terms within the Dark Web infrastructure.
-
-#### [cortico](https://github.com/BryanMoslo/cortico)
-A simple, efficient, and high-performance URL shortener application written in Go, focusing on speed and minimal overhead.
-
----
-
-### 📊 GitHub Stats
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=BryanMoslo&layout=compact&theme=tokyonight)
-
----
-
 ### 📫 Connect with me
 
 - **LinkedIn:** [linkedin.com/in/your-profile]([https://linkedin.com/in/your-profile](https://www.linkedin.com/in/bryanalgutria/)) <!-- Replace with your actual link -->
