@@ -13,9 +13,8 @@ I specialize in building robust, scalable backend systems and developer tools. W
 
 ### 📫 Connect with me
 
-- **LinkedIn:** [linkedin.com/in/your-profile]([https://linkedin.com/in/your-profile](https://www.linkedin.com/in/bryanalgutria/)) <!-- Replace with your actual link -->
-- **Twitter:** [@your_handle]([https://twitter.com/your_handle](https://twitter.com/bryanalgutria)) <!-- Replace with your actual link -->
-- **Portfolio:** [BryanMoslo.github.io](https://BryanMoslo.github.io)
+- **LinkedIn:** [linkedin.com/in/bryanalgutria]([https://linkedin.com/in/your-profile](https://www.linkedin.com/in/bryanalgutria/)) <!-- Replace with your actual link -->
+- **Twitter:** [@BryanAlgutria]([https://twitter.com/your_handle](https://twitter.com/bryanalgutria)) <!-- Replace with your actual link -->
 
 ---
 
