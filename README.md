@@ -1,21 +1,22 @@
 # Hi there, I'm Bryan from [Wawandco](https://wawand.co) 👋
 
-### 🚀 Full-Stack Engineer & Go Enthusiast
-I specialize in building robust, scalable backend systems and developer tools. With a deep focus on the **Go ecosystem**, I contribute to frameworks and build utilities that simplify the development lifecycle, from SMTP servers to URL shorteners and financial tools.
+### Engineering Leader · Building teams that ship
+
+I lead senior engineering teams embedded in SaaS companies, turning ambiguous product goals into reliable systems and predictable delivery. 
 
 ---
 
-### 🛠️ Skills & Technologies
+### 🧭 What I focus on
 
-- **Languages:** ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=java&logoColor=white)
-- **Frameworks:** ![Leapkit](https://img.shields.io/badge/Leapkit-Go-blue?style=flat-square) ![GoBuffalo](https://img.shields.io/badge/Buffalo-Go-cyan?style=flat-square) ![Rails](https://img.shields.io/badge/Rails-CC0000?style=flat-square&logo=ruby-on-rails&logoColor=white)
-- **Specialties:** TDD (Test Driven Development), API Design, SMTP Protocols, Algorithm Optimization, Financial Engineering.
+- **Delivery & Execution:** Technical direction, architecture decisions, and delivery practices that hold up as teams and products scale.
+- **People Development:** Mentoring senior engineers, raising the bar, and building teams that don't depend on heroes.
+- **Technological Evolution:** Defining engineering standards and leading the practical adoption of AI in day-to-day development workflows.
 
-### 📫 Connect with me
+### 📫 Connect
 
-- **LinkedIn:** [linkedin.com/in/bryanalgutria]([https://linkedin.com/in/your-profile](https://www.linkedin.com/in/bryanalgutria/)) <!-- Replace with your actual link -->
-- **Twitter:** [@BryanAlgutria]([https://twitter.com/your_handle](https://twitter.com/bryanalgutria)) <!-- Replace with your actual link -->
+- **LinkedIn:** [linkedin.com/in/bryanalgutria](https://www.linkedin.com/in/bryanalgutria/)
+- **X / Twitter:** [@bryanalgutria](https://twitter.com/bryanalgutria)
 
 ---
 
-*“Simplicity is the ultimate sophistication.” — Done is better than perfect, but having fun in the process is non-negotiable.*
+*Simple systems, strong teams, steady delivery.*
